@@ -1,0 +1,2 @@
+-- indigo-space — minimal Lua helper module
+-- Author: @mirage9io
